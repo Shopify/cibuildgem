@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Gems are now compiled and tested against Ruby 4.1.
+
 ### Security
 
 - `cibuildgem release` no longer runs `gem push` through a shell. The `.gem` filenames it iterates over come from

@@ -46,3 +46,4 @@ Here are some working examples on gem that have setup cibuildgem
 | Ruby 3.3| 🟢           | 🟢        | 🟢          | 🟢             | 🟢             |
 | Ruby 3.4| 🟢           | 🟢        | 🟢          | 🟢             | 🟢             |
 | Ruby 4.0| 🟢           | 🟢        | 🟠 (not tested)| 🟢             | 🟢             |
+| Ruby 4.1| 🟠 (not tested)| 🟢        | 🟠 (not tested)| 🟢             | 🟢             |
